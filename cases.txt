@@ -1,11 +1,11 @@
-ACCOUNT_LINES_AUDIT
-https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
-lines_balance
-limit_field
-peer_field
-quality_in
-quality_out
-freeze_peer
+TX_HISTORY_AUDIT
+https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/transaction-methods/tx_history
+tx_start
+transactions_list
+total_count
+ledger_range
+validated_flag
+limit_cap
 
 
 
