@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# TX_HISTORY_AUDIT
+Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/transaction-methods/tx_history
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: tx_start, transactions_list, total_count, ledger_range, validated_flag, limit_cap
